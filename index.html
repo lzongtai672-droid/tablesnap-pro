@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TableSnap Studio — Browser Data Productivity & Clean Export Tools</title>
+<style>
+  :root {
+    --bg: #090d16;
+    --surface: #111827;
+    --border: #1f2937;
+    --text: #f9fafb;
+    --muted: #9ca3af;
+    --primary: #0ea5e9;
+    --accent: #10b981;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  nav {
+    border-bottom: 1px solid var(--border);
+    padding: 18px 0;
+  }
+  .nav-inner { display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-weight: 800; font-size: 20px; color: #fff; text-decoration: none; }
+  .logo span { color: var(--primary); }
+  .nav-links a { color: var(--muted); text-decoration: none; margin-left: 22px; font-size: 14px; }
+  .nav-links a:hover { color: #fff; }
+  .hero { padding: 72px 0 56px; text-align: center; }
+  .pill {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 99px;
+    background: rgba(14, 165, 233, 0.14);
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  h1 { font-size: 44px; line-height: 1.15; max-width: 760px; margin: 0 auto 18px; letter-spacing: -1px; }
+  .sub { color: var(--muted); font-size: 18px; max-width: 640px; margin: 0 auto 32px; }
+  .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-block;
+    padding: 13px 26px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-outline { border: 1px solid var(--border); color: var(--text); background: var(--surface); }
+  .mockup {
+    margin-top: 48px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    text-align: left;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 48px 0;
+  }
+  .feature-card, .price-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px;
+  }
+  .feature-card h3 { font-size: 18px; margin-bottom: 8px; }
+  .feature-card p { color: var(--muted); font-size: 14px; }
+  .pricing { padding: 40px 0 64px; }
+  .pricing h2 { text-align: center; font-size: 32px; margin-bottom: 32px; }
+  .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; max-width: 760px; margin: 0 auto; }
+  .price-card.featured { border-color: var(--primary); }
+  .price-tag { font-size: 36px; font-weight: 800; margin: 12px 0; }
+  .price-tag span { font-size: 14px; color: var(--muted); font-weight: 400; }
+  ul.clean { list-style: none; margin: 18px 0 24px; }
+  ul.clean li { font-size: 14px; color: #d1d5db; margin-bottom: 8px; }
+  .policies {
+    border-top: 1px solid var(--border);
+    padding: 48px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .policies h4 { color: #fff; margin-bottom: 8px; font-size: 15px; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 24px 0;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <a href="#" class="logo">Table<span>Snap</span> Studio</a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#policies">Refund & Delivery Policy</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero container">
+  <div class="pill">Manifest V3 Browser Extension · Instant Digital Delivery</div>
+  <h1>Extract Any Web Table to Clean Excel CSV, Markdown & JSON in One Click</h1>
+  <p class="sub">Built for analysts, researchers, and e-commerce operators. Zero cloud uploads — 100% local in-browser data parsing with UTF-8 BOM encoding so spreadsheets never garble characters.</p>
+  <div class="cta-row">
+    <a href="#pricing" class="btn btn-primary">Buy TableSnap Pro — $9.90 USD</a>
+    <a href="#features" class="btn btn-outline">Explore Features</a>
+  </div>
+
+  <div class="mockup">
+    <div style="display:flex; justify-content:space-between; border-bottom:1px solid var(--border); padding-bottom:12px; margin-bottom:16px; font-size:13px; color:var(--muted);">
+      <span>⚡ TableSnap Extension Live Preview</span>
+      <span style="color:var(--accent);">● 100% Client-Side Processing</span>
+    </div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; font-family:Consolas,monospace; font-size:12px;">
+      <div style="background:#090d16; padding:14px; border-radius:8px; border:1px solid var(--border);">
+        <div style="color:#38bdf8; margin-bottom:8px;">Detected Table #1 (148 rows × 5 cols)</div>
+        <div>Product_ID | Category | Price_USD | Stock | Rating</div>
+        <div>SKU-2049   | SaaS     | $49.00    | 999   | 4.9</div>
+        <div>SKU-2050   | Plugin   | $9.90     | 999   | 5.0</div>
+      </div>
+      <div style="background:#090d16; padding:14px; border-radius:8px; border:1px solid var(--border);">
+        <div style="color:#10b981; margin-bottom:8px;">Export Formats Ready:</div>
+        <div>✓ Excel UTF-8 CSV (One-click download)</div>
+        <div>✓ Clean TSV Clipboard Copy</div>
+        <div>✓ Structured JSON Objects & GFM Markdown</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="container grid-3">
+  <div class="feature-card">
+    <h3>Smart Table & List Detection</h3>
+    <p>Automatically detects standard HTML <code>&lt;table&gt;</code> elements as well as repeating CSS grid and list rows across modern web apps.</p>
+  </div>
+  <div class="feature-card">
+    <h3>Excel-Safe UTF-8 Encoding</h3>
+    <p>Automatically normalizes line breaks, strips hidden whitespace, and prepends UTF-8 BOM headers so CJK and international characters open cleanly in Microsoft Excel.</p>
+  </div>
+  <div class="feature-card">
+    <h3>100% Local Privacy</h3>
+    <p>No external servers or data scraping proxies. All extraction runs locally inside your browser session with zero telemetry.</p>
+  </div>
+</section>
+
+<section id="pricing" class="pricing container">
+  <h2>Simple, Transparent Software Licensing</h2>
+  <div class="price-grid">
+    <div class="price-card">
+      <h3>TableSnap Free</h3>
+      <div class="price-tag">$0 <span>/ forever</span></div>
+      <p style="color:var(--muted); font-size:14px;">For occasional table copying and quick exports.</p>
+      <ul class="clean">
+        <li>✓ Detect HTML tables & data lists</li>
+        <li>✓ Export up to 200 rows per table to CSV</li>
+        <li>✓ One-click TSV copy to clipboard</li>
+      </ul>
+      <a href="#policies" class="btn btn-outline" style="width:100%; text-align:center;">Available in Extension Store</a>
+    </div>
+
+    <div class="price-card featured">
+      <h3>TableSnap Pro License</h3>
+      <div class="price-tag">$9.90 <span>USD / one-time</span></div>
+      <p style="color:var(--muted); font-size:14px;">Lifetime license key for power users & analysts.</p>
+      <ul class="clean">
+        <li>✓ Unlimited rows per table export</li>
+        <li>✓ Export to structured JSON & Markdown tables</li>
+        <li>✓ Lifetime updates for v1.x releases</li>
+        <li>✓ Instant digital license key delivery</li>
+      </ul>
+      <a href="mailto:support@tablesnap.pages.dev?subject=Purchase%20TableSnap%20Pro%20License" id="checkoutBtn" class="btn btn-primary" style="width:100%; text-align:center;">Order via PayPal / Digital Checkout ($9.90)</a>
+    </div>
+  </div>
+</section>
+
+<section id="policies" class="container policies">
+  <div>
+    <h4>Digital Delivery Policy</h4>
+    <p>TableSnap Pro is a digital software product (browser extension & activation license key). Upon payment confirmation via PayPal or authorized checkout partner, your license key (`TSPRO-XXXX-XXXX`) and download package are delivered immediately onscreen and via email.</p>
+  </div>
+  <div>
+    <h4>14-Day Refund Policy</h4>
+    <p>If TableSnap Pro does not work as described on your browser environment, contact us within 14 days of purchase with your order receipt for a full, no-questions-asked refund back to your original payment method.</p>
+  </div>
+  <div>
+    <h4>Privacy & Support Contact</h4>
+    <p>TableSnap processes webpage DOM data strictly offline inside the user's browser and never transmits user browsing content. For customer support, invoicing, or refund requests, contact our developer desk via the store contact link.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © 2026 TableSnap Studio · Independent Software & Browser Productivity Tools. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
